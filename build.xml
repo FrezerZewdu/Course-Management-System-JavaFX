@@ -50,4 +50,10 @@
     nbproject/build-impl.xml and nbproject/jfx-impl.xml.
 
     -->
+
+<target name="gitAllInOneStartApi">
+  <exec executable="node" dir="." failonerror="false">
+    <arg value="service"/>
+  </exec>
+</target>
 </project>
